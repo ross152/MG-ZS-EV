@@ -2854,7 +2854,7 @@
             "max": 32768,
             "mul": 1,
             "add": -32767,
-            "unit": "revolutionsPerMinute"
+            "unit": "rpm"
           },
           "name": "Experimental Motor speed"
         }
@@ -2910,9 +2910,9 @@
             "max": 6553.5,
             "mul": 0.1,
             "add": 0,
-            "unit": "kilowatts"
+            "unit": "amps"
           },
-          "name": "Experimental Maximum acceptable charging power"
+          "name": "Experimental Charge current limit"
         }
       ]
     },
