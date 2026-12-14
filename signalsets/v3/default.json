@@ -231,7 +231,10 @@
           },
           "name": "High voltage battery voltage"
         }
-      ]
+      ],
+      "filter": {
+        "to": 2021
+      }
     },
     {
       "hdr": "781",
@@ -255,7 +258,10 @@
           },
           "name": "High voltage battery current"
         }
-      ]
+      ],
+      "filter": {
+        "to": 2021
+      }
     },
     {
       "hdr": "7E5",
@@ -347,7 +353,10 @@
           },
           "name": "Is DC fast charging"
         }
-      ]
+      ],
+      "filter": {
+        "to": 2021
+      }
     },
     {
       "hdr": "781",
