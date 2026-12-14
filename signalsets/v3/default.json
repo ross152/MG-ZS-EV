@@ -769,6 +769,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 02 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU02_CIRCUIT_TEMP",
+          "path": "Battery.Modules.02",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B009"
         }
       ]
     },
@@ -834,6 +848,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 03 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU03_CIRCUIT_TEMP",
+          "path": "Battery.Modules.03",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B011"
         }
       ]
     },
@@ -899,6 +927,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 04 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU04_CIRCUIT_TEMP",
+          "path": "Battery.Modules.04",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B019"
         }
       ]
     },
@@ -964,6 +1006,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 05 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU05_CIRCUIT_TEMP",
+          "path": "Battery.Modules.05",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B021"
         }
       ]
     },
@@ -1029,6 +1085,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 06 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU06_CIRCUIT_TEMP",
+          "path": "Battery.Modules.06",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B029"
         }
       ]
     },
@@ -1300,6 +1370,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 07 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU07_CIRCUIT_TEMP",
+          "path": "Battery.Modules.07",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0A3"
         }
       ]
     },
@@ -1365,6 +1449,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 08 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU08_CIRCUIT_TEMP",
+          "path": "Battery.Modules.08",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0AB"
         }
       ]
     },
@@ -1430,6 +1528,20 @@
             "unit": "celsius"
           },
           "name": "HV battery module 09 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU09_CIRCUIT_TEMP",
+          "path": "Battery.Modules.09",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0B3"
         }
       ]
     },
@@ -1440,7 +1552,7 @@
       "cmd": {
         "22": "B0BB"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1455,7 +1567,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 10 min voltage"
+          "name": "Experimental HV battery candidate B0BB min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU10_MAXVOLT",
@@ -1468,7 +1580,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 10 max voltage"
+          "name": "Experimental HV battery candidate B0BB max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU10_MINTEMP",
@@ -1481,7 +1593,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 10 min temperature"
+          "name": "Experimental HV battery candidate B0BB min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU10_MAXTEMP",
@@ -1494,7 +1606,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 10 max temperature"
+          "name": "Experimental HV battery candidate B0BB max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU10_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0BB"
         }
       ]
     },
@@ -1505,7 +1631,7 @@
       "cmd": {
         "22": "B0C3"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1520,7 +1646,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 11 min voltage"
+          "name": "Experimental HV battery candidate B0C3 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU11_MAXVOLT",
@@ -1533,7 +1659,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 11 max voltage"
+          "name": "Experimental HV battery candidate B0C3 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU11_MINTEMP",
@@ -1546,7 +1672,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 11 min temperature"
+          "name": "Experimental HV battery candidate B0C3 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU11_MAXTEMP",
@@ -1559,7 +1685,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 11 max temperature"
+          "name": "Experimental HV battery candidate B0C3 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU11_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0C3"
         }
       ]
     },
@@ -1570,7 +1710,7 @@
       "cmd": {
         "22": "B0CB"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1585,7 +1725,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 12 min voltage"
+          "name": "Experimental HV battery candidate B0CB min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU12_MAXVOLT",
@@ -1598,7 +1738,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 12 max voltage"
+          "name": "Experimental HV battery candidate B0CB max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU12_MINTEMP",
@@ -1611,7 +1751,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 12 min temperature"
+          "name": "Experimental HV battery candidate B0CB min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU12_MAXTEMP",
@@ -1624,7 +1764,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 12 max temperature"
+          "name": "Experimental HV battery candidate B0CB max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU12_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0CB"
         }
       ]
     },
@@ -1635,7 +1789,7 @@
       "cmd": {
         "22": "B0DB"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1650,7 +1804,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 13 min voltage"
+          "name": "Experimental HV battery candidate B0DB min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU13_MAXVOLT",
@@ -1663,7 +1817,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 13 max voltage"
+          "name": "Experimental HV battery candidate B0DB max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU13_MINTEMP",
@@ -1676,7 +1830,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 13 min temperature"
+          "name": "Experimental HV battery candidate B0DB min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU13_MAXTEMP",
@@ -1689,7 +1843,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 13 max temperature"
+          "name": "Experimental HV battery candidate B0DB max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU13_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0DB"
         }
       ]
     },
@@ -1700,7 +1868,7 @@
       "cmd": {
         "22": "B0DC"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1715,7 +1883,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 14 min voltage"
+          "name": "Experimental HV battery candidate B0DC min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU14_MAXVOLT",
@@ -1728,7 +1896,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 14 max voltage"
+          "name": "Experimental HV battery candidate B0DC max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU14_MINTEMP",
@@ -1741,7 +1909,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 14 min temperature"
+          "name": "Experimental HV battery candidate B0DC min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU14_MAXTEMP",
@@ -1754,7 +1922,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 14 max temperature"
+          "name": "Experimental HV battery candidate B0DC max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU14_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0DC"
         }
       ]
     },
@@ -1765,7 +1947,7 @@
       "cmd": {
         "22": "B0DD"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1780,7 +1962,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 15 min voltage"
+          "name": "Experimental HV battery candidate B0DD min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU15_MAXVOLT",
@@ -1793,7 +1975,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 15 max voltage"
+          "name": "Experimental HV battery candidate B0DD max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU15_MINTEMP",
@@ -1806,7 +1988,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 15 min temperature"
+          "name": "Experimental HV battery candidate B0DD min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU15_MAXTEMP",
@@ -1819,7 +2001,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 15 max temperature"
+          "name": "Experimental HV battery candidate B0DD max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU15_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0DD"
         }
       ]
     },
@@ -1830,7 +2026,7 @@
       "cmd": {
         "22": "B0DE"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1845,7 +2041,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 16 min voltage"
+          "name": "Experimental HV battery candidate B0DE min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU16_MAXVOLT",
@@ -1858,7 +2054,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 16 max voltage"
+          "name": "Experimental HV battery candidate B0DE max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU16_MINTEMP",
@@ -1871,7 +2067,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 16 min temperature"
+          "name": "Experimental HV battery candidate B0DE min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU16_MAXTEMP",
@@ -1884,7 +2080,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 16 max temperature"
+          "name": "Experimental HV battery candidate B0DE max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU16_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B0DE"
         }
       ]
     },
@@ -1895,7 +2105,7 @@
       "cmd": {
         "22": "B10E"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1910,7 +2120,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 17 min voltage"
+          "name": "Experimental HV battery candidate B10E min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU17_MAXVOLT",
@@ -1923,7 +2133,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 17 max voltage"
+          "name": "Experimental HV battery candidate B10E max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU17_MINTEMP",
@@ -1936,7 +2146,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 17 min temperature"
+          "name": "Experimental HV battery candidate B10E min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU17_MAXTEMP",
@@ -1949,7 +2159,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 17 max temperature"
+          "name": "Experimental HV battery candidate B10E max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU17_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B10E"
         }
       ]
     },
@@ -1960,7 +2184,7 @@
       "cmd": {
         "22": "B10F"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -1975,7 +2199,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 18 min voltage"
+          "name": "Experimental HV battery candidate B10F min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU18_MAXVOLT",
@@ -1988,7 +2212,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 18 max voltage"
+          "name": "Experimental HV battery candidate B10F max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU18_MINTEMP",
@@ -2001,7 +2225,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 18 min temperature"
+          "name": "Experimental HV battery candidate B10F min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU18_MAXTEMP",
@@ -2014,7 +2238,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 18 max temperature"
+          "name": "Experimental HV battery candidate B10F max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU18_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B10F"
         }
       ]
     },
@@ -2025,7 +2263,7 @@
       "cmd": {
         "22": "B110"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -2040,7 +2278,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 19 min voltage"
+          "name": "Experimental HV battery candidate B110 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU19_MAXVOLT",
@@ -2053,7 +2291,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 19 max voltage"
+          "name": "Experimental HV battery candidate B110 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU19_MINTEMP",
@@ -2066,7 +2304,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 19 min temperature"
+          "name": "Experimental HV battery candidate B110 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU19_MAXTEMP",
@@ -2079,7 +2317,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 19 max temperature"
+          "name": "Experimental HV battery candidate B110 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU19_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B110"
         }
       ]
     },
@@ -2090,7 +2342,7 @@
       "cmd": {
         "22": "B111"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -2105,7 +2357,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 20 min voltage"
+          "name": "Experimental HV battery candidate B111 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU20_MAXVOLT",
@@ -2118,7 +2370,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 20 max voltage"
+          "name": "Experimental HV battery candidate B111 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU20_MINTEMP",
@@ -2131,7 +2383,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 20 min temperature"
+          "name": "Experimental HV battery candidate B111 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU20_MAXTEMP",
@@ -2144,7 +2396,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 20 max temperature"
+          "name": "Experimental HV battery candidate B111 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU20_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B111"
         }
       ]
     },
@@ -2155,7 +2421,7 @@
       "cmd": {
         "22": "B112"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -2170,7 +2436,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 21 min voltage"
+          "name": "Experimental HV battery candidate B112 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU21_MAXVOLT",
@@ -2183,7 +2449,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 21 max voltage"
+          "name": "Experimental HV battery candidate B112 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU21_MINTEMP",
@@ -2196,7 +2462,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 21 min temperature"
+          "name": "Experimental HV battery candidate B112 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU21_MAXTEMP",
@@ -2209,7 +2475,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 21 max temperature"
+          "name": "Experimental HV battery candidate B112 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU21_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B112"
         }
       ]
     },
@@ -2220,7 +2500,7 @@
       "cmd": {
         "22": "B113"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -2235,7 +2515,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 22 min voltage"
+          "name": "Experimental HV battery candidate B113 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU22_MAXVOLT",
@@ -2248,7 +2528,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 22 max voltage"
+          "name": "Experimental HV battery candidate B113 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU22_MINTEMP",
@@ -2261,7 +2541,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 22 min temperature"
+          "name": "Experimental HV battery candidate B113 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU22_MAXTEMP",
@@ -2274,7 +2554,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 22 max temperature"
+          "name": "Experimental HV battery candidate B113 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU22_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B113"
         }
       ]
     },
@@ -2285,7 +2579,7 @@
       "cmd": {
         "22": "B114"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -2300,7 +2594,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 23 min voltage"
+          "name": "Experimental HV battery candidate B114 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU23_MAXVOLT",
@@ -2313,7 +2607,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 23 max voltage"
+          "name": "Experimental HV battery candidate B114 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU23_MINTEMP",
@@ -2326,7 +2620,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 23 min temperature"
+          "name": "Experimental HV battery candidate B114 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU23_MAXTEMP",
@@ -2339,7 +2633,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 23 max temperature"
+          "name": "Experimental HV battery candidate B114 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU23_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B114"
         }
       ]
     },
@@ -2350,7 +2658,7 @@
       "cmd": {
         "22": "B115"
       },
-      "freq": 180,
+      "freq": 300,
       "filter": {
         "from": 2021
       },
@@ -2365,7 +2673,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 24 min voltage"
+          "name": "Experimental HV battery candidate B115 min voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU24_MAXVOLT",
@@ -2378,7 +2686,7 @@
             "add": 1,
             "unit": "volts"
           },
-          "name": "HV battery module 24 max voltage"
+          "name": "Experimental HV battery candidate B115 max voltage"
         },
         {
           "id": "ZSEV_HVBAT_CMU24_MINTEMP",
@@ -2391,7 +2699,7 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 24 min temperature"
+          "name": "Experimental HV battery candidate B115 min temperature"
         },
         {
           "id": "ZSEV_HVBAT_CMU24_MAXTEMP",
@@ -2404,7 +2712,21 @@
             "add": -40,
             "unit": "celsius"
           },
-          "name": "HV battery module 24 max temperature"
+          "name": "Experimental HV battery candidate B115 max temperature"
+        },
+        {
+          "id": "ZSEV_HVBAT_CMU24_CIRCUIT_TEMP",
+          "path": "Battery.Experimental",
+          "fmt": {
+            "bix": 48,
+            "len": 8,
+            "min": -40,
+            "max": 87.5,
+            "div": 2,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental circuit temperature B115"
         }
       ]
     },
