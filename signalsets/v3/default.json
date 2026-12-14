@@ -2803,6 +2803,230 @@
           "name": "Minimum voltage cell identifier"
         }
       ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B401"
+      },
+      "freq": 2,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_MOTOR_TORQUE",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": -3276.7,
+            "max": 3276.8,
+            "mul": 0.1,
+            "add": -3276.7,
+            "unit": "newtonMeters"
+          },
+          "name": "Experimental Motor torque"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B402"
+      },
+      "freq": 2,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_MOTOR_RPM",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": -32767,
+            "max": 32768,
+            "mul": 1,
+            "add": -32767,
+            "unit": "revolutionsPerMinute"
+          },
+          "name": "Experimental Motor speed"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B405"
+      },
+      "freq": 30,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_MOTOR_TEMP",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 8,
+            "min": -40,
+            "max": 215,
+            "mul": 1,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental Motor temperature"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B712"
+      },
+      "freq": 30,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_CHARGE_LIMIT",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "mul": 0.1,
+            "add": 0,
+            "unit": "kilowatts"
+          },
+          "name": "Experimental Maximum acceptable charging power"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B581"
+      },
+      "freq": 30,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_IN_CURRENT",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": -3276.7,
+            "max": 3276.8,
+            "mul": 0.1,
+            "add": -3276.7,
+            "unit": "amps"
+          },
+          "name": "Experimental DC-DC input current"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B582"
+      },
+      "freq": 30,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_IN_VOLTAGE",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "mul": 0.1,
+            "add": 0,
+            "unit": "volts"
+          },
+          "name": "Experimental DC-DC input voltage"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B583"
+      },
+      "freq": 30,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_OUT_CURRENT",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "mul": 0.1,
+            "add": 0,
+            "unit": "amps"
+          },
+          "name": "Experimental DC-DC output current"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B584"
+      },
+      "freq": 30,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_OUT_VOLTAGE",
+          "path": "Drivetrain",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "mul": 0.1,
+            "add": 0,
+            "unit": "volts"
+          },
+          "name": "Experimental DC-DC output voltage"
+        }
+      ]
     }
   ]
 }
