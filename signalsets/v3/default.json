@@ -276,8 +276,19 @@
             "add": 6,
             "unit": "percent"
           },
-          "name": "State of charge",
+          "name": "Estimated dashboard state of charge",
           "suggestedMetric": "stateOfCharge"
+        },
+        {
+          "id": "ZSEV_SOC_RAW",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 100,
+            "div": 10,
+            "unit": "percent"
+          },
+          "name": "Raw BMS state of charge"
         }
       ]
     },
@@ -299,7 +310,7 @@
             "div": 10,
             "unit": "kilometers"
           },
-          "name": "Estimated Range",
+          "name": "BMS estimated range",
           "suggestedMetric": "electricRange"
         }
       ]
@@ -1136,15 +1147,14 @@
       },
       "signals": [
         {
-          "id": "ZSEV_HVBAT_CHARGING",
+          "id": "ZSEV_HVBAT_STATUS",
           "path": "Battery",
           "fmt": {
-            "bix": 7,
-            "len": 1,
-            "max": 1,
+            "len": 8,
+            "max": 255,
             "unit": "scalar"
           },
-          "name": "HV battery is charging?"
+          "name": "BMS status code"
         }
       ]
     },
@@ -2395,6 +2405,80 @@
             "unit": "celsius"
           },
           "name": "HV battery module 24 max temperature"
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "B058"
+      },
+      "freq": 10,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_CELL_MAX_V",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 65.535,
+            "div": 1000,
+            "unit": "volts"
+          },
+          "name": "Maximum cell voltage"
+        },
+        {
+          "id": "ZSEV_CELL_MAX_INDEX",
+          "path": "Battery",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "Maximum voltage cell identifier"
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "B059"
+      },
+      "freq": 10,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_CELL_MIN_V",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 65.535,
+            "div": 1000,
+            "unit": "volts"
+          },
+          "name": "Minimum cell voltage"
+        },
+        {
+          "id": "ZSEV_CELL_MIN_INDEX",
+          "path": "Battery",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "Minimum voltage cell identifier"
         }
       ]
     }
