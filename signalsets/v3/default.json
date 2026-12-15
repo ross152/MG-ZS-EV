@@ -3036,6 +3036,483 @@
           "name": "Experimental DC-DC output voltage"
         }
       ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "0112"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_LV_VOLTAGE",
+          "path": "Auxiliary",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 25.5,
+            "mul": 0.1,
+            "add": 0,
+            "unit": "volts"
+          },
+          "name": "Experimental 12 V battery voltage"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "BB01"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_AC_COMP_POWER",
+          "path": "Auxiliary",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 655.35,
+            "mul": 0.01,
+            "add": 0,
+            "unit": "kilowatts"
+          },
+          "name": "Experimental AC compressor power"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "BB91"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_FAN_RAW",
+          "path": "Auxiliary",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental Radiator fan raw status"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B309"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_COOLANT_TEMP",
+          "path": "Auxiliary",
+          "fmt": {
+            "len": 8,
+            "min": -40,
+            "max": 215,
+            "mul": 1,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental Coolant temperature"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B580"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_MODE",
+          "path": "Auxiliary",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental DC-DC mode code"
+        }
+      ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "dbg": true,
+      "cmd": {
+        "22": "B587"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_TEMP",
+          "path": "Auxiliary",
+          "fmt": {
+            "len": 8,
+            "min": -40,
+            "max": 215,
+            "mul": 1,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental DC-DC temperature"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E013"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_TEMP",
+          "path": "Climate",
+          "fmt": {
+            "len": 16,
+            "min": -30,
+            "max": 6523.5,
+            "mul": 0.1,
+            "add": -30,
+            "unit": "celsius"
+          },
+          "name": "Experimental HVAC temperature"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E037"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_STATUS",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental HVAC status code"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E00F"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_BLOWER",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "bix": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental Blower raw code"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E007"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_VENT",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental Vent selection code"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E02D"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_AC",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental AC status code"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E01E"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_RECIRC",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental Recirculation code"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E038"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_REAR_DEMIST",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental Rear demister code"
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E02C"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_FRONT_DEMIST",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental Front demister code"
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "B049"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_RELAY_B",
+          "path": "Battery.Internal",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental BMS main relay B status"
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "B04A"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_RELAY_G",
+          "path": "Battery.Internal",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental BMS main relay G status"
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "B052"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_RELAY_P",
+          "path": "Battery.Internal",
+          "fmt": {
+            "len": 8,
+            "min": 0,
+            "max": 255,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          },
+          "name": "Experimental BMS main relay P status"
+        }
+      ]
     }
   ]
 }
