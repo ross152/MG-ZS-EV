@@ -3238,34 +3238,6 @@
       "rax": "758",
       "dbg": true,
       "cmd": {
-        "22": "E037"
-      },
-      "freq": 60,
-      "filter": {
-        "from": 2023,
-        "to": 2023
-      },
-      "signals": [
-        {
-          "id": "ZSEV_HVAC_STATUS",
-          "path": "Climate",
-          "fmt": {
-            "len": 8,
-            "min": 0,
-            "max": 255,
-            "mul": 1,
-            "add": 0,
-            "unit": "scalar"
-          },
-          "name": "Experimental HVAC status code"
-        }
-      ]
-    },
-    {
-      "hdr": "750",
-      "rax": "758",
-      "dbg": true,
-      "cmd": {
         "22": "E00F"
       },
       "freq": 60,
@@ -3286,35 +3258,7 @@
             "add": 0,
             "unit": "scalar"
           },
-          "name": "Experimental Blower raw code"
-        }
-      ]
-    },
-    {
-      "hdr": "750",
-      "rax": "758",
-      "dbg": true,
-      "cmd": {
-        "22": "E007"
-      },
-      "freq": 60,
-      "filter": {
-        "from": 2023,
-        "to": 2023
-      },
-      "signals": [
-        {
-          "id": "ZSEV_HVAC_VENT",
-          "path": "Climate",
-          "fmt": {
-            "len": 8,
-            "min": 0,
-            "max": 255,
-            "mul": 1,
-            "add": 0,
-            "unit": "scalar"
-          },
-          "name": "Experimental Vent selection code"
+          "name": "Experimental HVAC blower raw byte B"
         }
       ]
     },
@@ -3342,63 +3286,7 @@
             "add": 0,
             "unit": "scalar"
           },
-          "name": "Experimental AC status code"
-        }
-      ]
-    },
-    {
-      "hdr": "750",
-      "rax": "758",
-      "dbg": true,
-      "cmd": {
-        "22": "E01E"
-      },
-      "freq": 60,
-      "filter": {
-        "from": 2023,
-        "to": 2023
-      },
-      "signals": [
-        {
-          "id": "ZSEV_HVAC_RECIRC",
-          "path": "Climate",
-          "fmt": {
-            "len": 8,
-            "min": 0,
-            "max": 255,
-            "mul": 1,
-            "add": 0,
-            "unit": "scalar"
-          },
-          "name": "Experimental Recirculation code"
-        }
-      ]
-    },
-    {
-      "hdr": "750",
-      "rax": "758",
-      "dbg": true,
-      "cmd": {
-        "22": "E038"
-      },
-      "freq": 60,
-      "filter": {
-        "from": 2023,
-        "to": 2023
-      },
-      "signals": [
-        {
-          "id": "ZSEV_HVAC_REAR_DEMIST",
-          "path": "Climate",
-          "fmt": {
-            "len": 8,
-            "min": 0,
-            "max": 255,
-            "mul": 1,
-            "add": 0,
-            "unit": "scalar"
-          },
-          "name": "Experimental Rear demister code"
+          "name": "Experimental AC status code (0 or 64 observed)"
         }
       ]
     },
@@ -3426,7 +3314,7 @@
             "add": 0,
             "unit": "scalar"
           },
-          "name": "Experimental Front demister code"
+          "name": "Experimental front demister code (0, 16, 17 observed)"
         }
       ]
     },
