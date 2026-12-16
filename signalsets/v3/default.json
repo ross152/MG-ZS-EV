@@ -3052,7 +3052,7 @@
       "signals": [
         {
           "id": "ZSEV_LV_VOLTAGE",
-          "path": "Auxiliary",
+          "path": "Electrical",
           "fmt": {
             "len": 8,
             "min": 0,
@@ -3080,7 +3080,7 @@
       "signals": [
         {
           "id": "ZSEV_AC_COMP_POWER",
-          "path": "Auxiliary",
+          "path": "Climate",
           "fmt": {
             "len": 16,
             "min": 0,
@@ -3108,7 +3108,7 @@
       "signals": [
         {
           "id": "ZSEV_FAN_RAW",
-          "path": "Auxiliary",
+          "path": "Engine",
           "fmt": {
             "len": 8,
             "min": 0,
@@ -3136,7 +3136,7 @@
       "signals": [
         {
           "id": "ZSEV_COOLANT_TEMP",
-          "path": "Auxiliary",
+          "path": "Drivetrain",
           "fmt": {
             "len": 8,
             "min": -40,
@@ -3164,7 +3164,7 @@
       "signals": [
         {
           "id": "ZSEV_DCDC_MODE",
-          "path": "Auxiliary",
+          "path": "Electrical",
           "fmt": {
             "len": 8,
             "min": 0,
@@ -3192,7 +3192,7 @@
       "signals": [
         {
           "id": "ZSEV_DCDC_TEMP",
-          "path": "Auxiliary",
+          "path": "Electrical",
           "fmt": {
             "len": 8,
             "min": -40,
@@ -3417,7 +3417,7 @@
       "signals": [
         {
           "id": "ZSEV_HVAC_AMBIENT",
-          "path": "Experimental",
+          "path": "Climate.Experimental",
           "name": "Experimental Ambient temperature",
           "fmt": {
             "len": 16,
@@ -3445,7 +3445,7 @@
       "signals": [
         {
           "id": "ZSEV_CMU01_CAND_MIN",
-          "path": "Experimental",
+          "path": "Battery.Experimental.Modules.01",
           "name": "Experimental CMU01 candidate minimum voltage",
           "fmt": {
             "len": 16,
@@ -3458,7 +3458,7 @@
         },
         {
           "id": "ZSEV_CMU01_CAND_MAX",
-          "path": "Experimental",
+          "path": "Battery.Experimental.Modules.01",
           "name": "Experimental CMU01 candidate maximum voltage",
           "fmt": {
             "len": 16,
@@ -3472,7 +3472,7 @@
         },
         {
           "id": "ZSEV_CMU01_CAND_TEMP2",
-          "path": "Experimental",
+          "path": "Battery.Experimental.Modules.01",
           "name": "Experimental CMU01 candidate temperature 2",
           "fmt": {
             "len": 8,
@@ -3486,7 +3486,7 @@
         },
         {
           "id": "ZSEV_CMU01_CAND_TEMP1",
-          "path": "Experimental",
+          "path": "Battery.Experimental.Modules.01",
           "name": "Experimental CMU01 candidate temperature 1",
           "fmt": {
             "len": 8,
@@ -3500,7 +3500,7 @@
         },
         {
           "id": "ZSEV_CMU01_CAND_CIRCUIT",
-          "path": "Experimental",
+          "path": "Battery.Experimental.Modules.01",
           "name": "Experimental CMU01 candidate circuit temperature",
           "fmt": {
             "len": 8,
@@ -3529,7 +3529,7 @@
       "signals": [
         {
           "id": "ZSEV_BMS_SW_RAW",
-          "path": "Experimental",
+          "path": "Battery.Experimental.BMS",
           "name": "Experimental BMS software identifier bytes H-J",
           "fmt": {
             "len": 24,
@@ -3558,7 +3558,7 @@
       "signals": [
         {
           "id": "ZSEV_EVCC_ALT_CURRENT",
-          "path": "Experimental",
+          "path": "Battery.Experimental.EVCC",
           "name": "Experimental Alternate EVCC current",
           "fmt": {
             "len": 16,
@@ -3586,7 +3586,7 @@
       "signals": [
         {
           "id": "ZSEV_EVCC_ALT_MAX_CURRENT",
-          "path": "Experimental",
+          "path": "Battery.Experimental.EVCC",
           "name": "Experimental Alternate EVCC maximum current",
           "fmt": {
             "len": 16,
@@ -3614,7 +3614,7 @@
       "signals": [
         {
           "id": "ZSEV_EVCC_ALT_VOLTAGE",
-          "path": "Experimental",
+          "path": "Battery.Experimental.EVCC",
           "name": "Experimental Alternate EVCC voltage",
           "fmt": {
             "len": 16,
