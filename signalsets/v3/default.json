@@ -3628,6 +3628,160 @@
           }
         }
       ]
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "B120"
+      },
+      "freq": 5,
+      "signals": [
+        {
+          "id": "ZSEV_BRAKE",
+          "path": "Control",
+          "fmt": {
+            "len": 16,
+            "max": 6553.5,
+            "div": 10,
+            "unit": "percent"
+          },
+          "name": "Brake pedal (experimental %)"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "B71B"
+      },
+      "freq": 10,
+      "signals": [
+        {
+          "id": "ZSEV_CHG_CONNECTED",
+          "path": "Battery",
+          "fmt": {
+            "bix": 7,
+            "len": 1,
+            "max": 1,
+            "unit": "yesno"
+          },
+          "name": "Experimental charger connected"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "B900"
+      },
+      "freq": 10,
+      "signals": [
+        {
+          "id": "ZSEV_GEAR_RAW",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "Experimental gear selector raw code"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "B705"
+      },
+      "freq": 10,
+      "signals": [
+        {
+          "id": "ZSEV_HVBAT_V_VCU",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 6553.5,
+            "div": 10,
+            "unit": "volts"
+          },
+          "name": "Experimental VCU HV battery voltage"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "B703"
+      },
+      "freq": 15,
+      "signals": [
+        {
+          "id": "ZSEV_HV_CONTACTOR",
+          "path": "Battery",
+          "fmt": {
+            "bix": 7,
+            "len": 1,
+            "max": 1,
+            "unit": "yesno"
+          },
+          "name": "Experimental HV contactor closed"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "cmd": {
+        "22": "B047"
+      },
+      "freq": 30,
+      "signals": [
+        {
+          "id": "ZSEV_HVBAT_ERR",
+          "path": "Battery",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "Experimental BMS error indicator (raw)"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
     }
   ]
 }
