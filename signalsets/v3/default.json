@@ -3401,6 +3401,231 @@
           "name": "Experimental BMS main relay P status"
         }
       ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E01B"
+      },
+      "freq": 300,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_AMBIENT",
+          "path": "Experimental",
+          "name": "Experimental Ambient temperature",
+          "fmt": {
+            "len": 16,
+            "min": -40,
+            "max": 6513.5,
+            "mul": 0.1,
+            "add": -40,
+            "unit": "celsius"
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "B001"
+      },
+      "freq": 300,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_CMU01_CAND_MIN",
+          "path": "Experimental",
+          "name": "Experimental CMU01 candidate minimum voltage",
+          "fmt": {
+            "len": 16,
+            "min": 1,
+            "max": 33.7675,
+            "mul": 0.0005,
+            "add": 1,
+            "unit": "volts"
+          }
+        },
+        {
+          "id": "ZSEV_CMU01_CAND_MAX",
+          "path": "Experimental",
+          "name": "Experimental CMU01 candidate maximum voltage",
+          "fmt": {
+            "len": 16,
+            "bix": 16,
+            "min": 1,
+            "max": 33.7675,
+            "mul": 0.0005,
+            "add": 1,
+            "unit": "volts"
+          }
+        },
+        {
+          "id": "ZSEV_CMU01_CAND_TEMP2",
+          "path": "Experimental",
+          "name": "Experimental CMU01 candidate temperature 2",
+          "fmt": {
+            "len": 8,
+            "bix": 32,
+            "min": -40,
+            "max": 87.5,
+            "mul": 0.5,
+            "add": -40,
+            "unit": "celsius"
+          }
+        },
+        {
+          "id": "ZSEV_CMU01_CAND_TEMP1",
+          "path": "Experimental",
+          "name": "Experimental CMU01 candidate temperature 1",
+          "fmt": {
+            "len": 8,
+            "bix": 40,
+            "min": -40,
+            "max": 87.5,
+            "mul": 0.5,
+            "add": -40,
+            "unit": "celsius"
+          }
+        },
+        {
+          "id": "ZSEV_CMU01_CAND_CIRCUIT",
+          "path": "Experimental",
+          "name": "Experimental CMU01 candidate circuit temperature",
+          "fmt": {
+            "len": 8,
+            "bix": 48,
+            "min": -40,
+            "max": 87.5,
+            "mul": 0.5,
+            "add": -40,
+            "unit": "celsius"
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "7E5",
+      "rax": "7ED",
+      "dbg": true,
+      "cmd": {
+        "22": "F194"
+      },
+      "freq": 300,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_BMS_SW_RAW",
+          "path": "Experimental",
+          "name": "Experimental BMS software identifier bytes H-J",
+          "fmt": {
+            "len": 24,
+            "bix": 56,
+            "min": 0,
+            "max": 16777215,
+            "mul": 1,
+            "add": 0,
+            "unit": "scalar"
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "784",
+      "rax": "78C",
+      "dbg": true,
+      "cmd": {
+        "22": "B001"
+      },
+      "freq": 300,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_EVCC_ALT_CURRENT",
+          "path": "Experimental",
+          "name": "Experimental Alternate EVCC current",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "mul": 0.1,
+            "add": 0,
+            "unit": "amps"
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "784",
+      "rax": "78C",
+      "dbg": true,
+      "cmd": {
+        "22": "B003"
+      },
+      "freq": 300,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_EVCC_ALT_MAX_CURRENT",
+          "path": "Experimental",
+          "name": "Experimental Alternate EVCC maximum current",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 16383.75,
+            "mul": 0.25,
+            "add": 0,
+            "unit": "amps"
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "784",
+      "rax": "78C",
+      "dbg": true,
+      "cmd": {
+        "22": "B010"
+      },
+      "freq": 300,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_EVCC_ALT_VOLTAGE",
+          "path": "Experimental",
+          "name": "Experimental Alternate EVCC voltage",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 655.35,
+            "mul": 0.01,
+            "add": 0,
+            "unit": "volts"
+          }
+        }
+      ]
     }
   ]
 }
