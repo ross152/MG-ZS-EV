@@ -1157,7 +1157,8 @@
             "mul": 0.25,
             "unit": "volts"
           },
-          "name": "HV battery voltage"
+          "name": "HV battery voltage",
+          "suggestedMetric": "tractionBatteryVoltage"
         }
       ]
     },
@@ -1184,7 +1185,8 @@
             "unit": "amps",
             "min": -1000
           },
-          "name": "HV battery current"
+          "name": "HV battery current",
+          "suggestedMetric": "tractionBatteryCurrent"
         }
       ]
     },
