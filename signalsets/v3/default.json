@@ -3559,7 +3559,7 @@
         {
           "id": "ZSEV_EVCC_ALT_CURRENT",
           "path": "Battery.Experimental.EVCC",
-          "name": "Experimental Alternate EVCC current",
+          "name": "Experimental alternate EVCC current (inactive value unverified)",
           "fmt": {
             "len": 16,
             "min": 0,
@@ -3587,11 +3587,11 @@
         {
           "id": "ZSEV_EVCC_ALT_MAX_CURRENT",
           "path": "Battery.Experimental.EVCC",
-          "name": "Experimental Alternate EVCC maximum current",
+          "name": "Experimental alternate EVCC maximum current (8-bit)",
           "fmt": {
-            "len": 16,
+            "len": 8,
             "min": 0,
-            "max": 16383.75,
+            "max": 63.75,
             "mul": 0.25,
             "add": 0,
             "unit": "amps"
@@ -3615,7 +3615,7 @@
         {
           "id": "ZSEV_EVCC_ALT_VOLTAGE",
           "path": "Battery.Experimental.EVCC",
-          "name": "Experimental Alternate EVCC voltage",
+          "name": "Experimental alternate EVCC voltage (inactive value unverified)",
           "fmt": {
             "len": 16,
             "min": 0,
