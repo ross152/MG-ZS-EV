@@ -1236,6 +1236,36 @@
             "unit": "scalar"
           },
           "name": "BMS status code"
+        },
+        {
+          "id": "ZSEV_BMS_LABEL",
+          "name": "BMS state (provisional)",
+          "path": "Battery",
+          "fmt": {
+            "len": 8,
+            "map": {
+              "1": {
+                "value": "Idle",
+                "description": "Idle"
+              },
+              "3": {
+                "value": "Running or accessory",
+                "description": "Running or accessory"
+              },
+              "6": {
+                "value": "AC charging",
+                "description": "AC charging"
+              },
+              "7": {
+                "value": "CCS charging",
+                "description": "CCS charging"
+              },
+              "12": {
+                "value": "Starting charge",
+                "description": "Starting charge"
+              }
+            }
+          }
         }
       ]
     },
@@ -3698,6 +3728,28 @@
             "unit": "scalar"
           },
           "name": "Experimental gear selector raw code"
+        },
+        {
+          "id": "ZSEV_GEAR_LABEL",
+          "name": "Gear (provisional)",
+          "path": "Transmission",
+          "fmt": {
+            "len": 8,
+            "map": {
+              "5": {
+                "value": "Drive",
+                "description": "Drive"
+              },
+              "7": {
+                "value": "Reverse",
+                "description": "Reverse"
+              },
+              "8": {
+                "value": "Park",
+                "description": "Park"
+              }
+            }
+          }
         }
       ],
       "dbg": true,
@@ -3775,6 +3827,84 @@
             "unit": "scalar"
           },
           "name": "Experimental BMS error indicator (raw)"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "B18C"
+      },
+      "freq": 30,
+      "signals": [
+        {
+          "id": "ZSEV_IGN",
+          "path": "Engine",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          },
+          "name": "Experimental Ignition state (raw)"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "7E3",
+      "rax": "7EB",
+      "cmd": {
+        "22": "BA40"
+      },
+      "freq": 30,
+      "signals": [
+        {
+          "id": "ZSEV_PARK_BRAKE",
+          "path": "Control",
+          "fmt": {
+            "len": 8,
+            "max": 1,
+            "unit": "yesno"
+          },
+          "name": "Experimental Parking brake applied"
+        }
+      ],
+      "dbg": true,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "cmd": {
+        "22": "E01C"
+      },
+      "freq": 30,
+      "signals": [
+        {
+          "id": "ZSEV_PTC_T",
+          "path": "Climate",
+          "fmt": {
+            "len": 16,
+            "max": 6513.5,
+            "min": -40,
+            "div": 10,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental PTC cabin heater temperature"
         }
       ],
       "dbg": true,
