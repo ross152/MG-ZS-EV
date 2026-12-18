@@ -278,11 +278,11 @@
           "fmt": {
             "len": 16,
             "max": 100,
-            "div": 10,
-            "add": 6,
+            "mul": 0.1062446612,
+            "add": 1.36287036,
             "unit": "percent"
           },
-          "name": "Estimated dashboard state of charge",
+          "name": "Estimated dashboard SOC (fit for 25-83% displayed)",
           "suggestedMetric": "stateOfCharge"
         },
         {
@@ -3852,6 +3852,22 @@
             "unit": "scalar"
           },
           "name": "Experimental Ignition state (raw)"
+        },
+        {
+          "id": "ZSEV_IGN_LABEL",
+          "path": "Engine",
+          "name": "Ignition (provisional)",
+          "fmt": {
+            "len": 8,
+            "map": {
+              "0": {
+                "value": "Off"
+              },
+              "2": {
+                "value": "On"
+              }
+            }
+          }
         }
       ],
       "dbg": true,
@@ -3869,14 +3885,30 @@
       "freq": 30,
       "signals": [
         {
+          "id": "ZSEV_PARK_BRAKE_RAW",
+          "path": "Control",
+          "name": "Parking brake raw code",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar"
+          }
+        },
+        {
           "id": "ZSEV_PARK_BRAKE",
           "path": "Control",
           "fmt": {
             "len": 8,
-            "max": 1,
-            "unit": "yesno"
+            "map": {
+              "1": {
+                "value": "Applied"
+              },
+              "2": {
+                "value": "Released"
+              }
+            }
           },
-          "name": "Experimental Parking brake applied"
+          "name": "Parking brake (provisional)"
         }
       ],
       "dbg": true,
