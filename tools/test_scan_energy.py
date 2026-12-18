@@ -20,6 +20,20 @@ def sample(t, volts=400, amps=100):
 
 
 class ScanEnergyTests(unittest.TestCase):
+    def test_soc_estimate(self):
+        from scan_energy import dashboard_soc
+        for x, y in zip([77.3,66.5,65.8,54.5,48.1,37,35.8,21.7],[83,72,72,60,52,40,39,25]):
+            self.assertLess(abs(dashboard_soc(x)-y), 0.75)
+        for x in (None, 21, 78):
+            self.assertIsNone(dashboard_soc(x))
+
+    def test_event_crossings(self):
+        from scan_energy import recovery_events
+        events = recovery_events([(t,0,0,w) for t,w in [(0,10),(1,-10),(2,10),(20,-10),(21,-10)]],5)
+        self.assertEqual(len(events),2)
+        self.assertAlmostEqual(events[0]["returned_kwh"],5/3600)
+        self.assertAlmostEqual(events[0]["seconds"],1)
+
     def test_valid_voltage_current_and_padding(self):
         self.assertEqual(decode("22B0421", b"7ED0562B0420614\r"), ("B042", 389.0))
         self.assertEqual(decode("22B0431", b"7ED0562B0439C40AAAA\r"), ("B043", 0.0))
