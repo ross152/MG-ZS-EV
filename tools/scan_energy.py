@@ -17,7 +17,34 @@ from collections import defaultdict
 from contextlib import contextmanager
 from pathlib import Path, PurePosixPath
 
-VERSION = "0.7.1"
+VERSION = "0.8.2"
+
+
+def dashboard_soc(raw):
+    """Empirical 2023 LR estimate, restricted to eight observed endpoints."""
+    if raw is None or not 21.7 <= round(raw, 6) <= 77.3:
+        return None
+    return round(raw * 1.062446612 + 1.36287036, 2)
+
+
+def recovery_events(pairs, max_gap):
+    """Split observed pack return at zero crossings and gaps. No brake attribution."""
+    events = []
+    active = None
+    for a, b in zip(pairs, pairs[1:]):
+        dt = b[0] - a[0]
+        if not 0 < dt <= min(max_gap, 2) or min(a[3], b[3]) >= 0:
+            active = None
+            continue
+        if active is None or a[3] >= 0:
+            active = dict(returned_kwh=0.0, peak_kw=0.0, seconds=0.0)
+            events.append(active)
+        active["returned_kwh"] += split_energy(a[3], b[3], dt)[1]
+        active["peak_kw"] = max(active["peak_kw"], -min(a[3], b[3]))
+        active["seconds"] += dt if max(a[3], b[3]) <= 0 else dt * abs(min(a[3], b[3]) / (a[3]-b[3]))
+    return events
+
+
 # Validated 2023 Australian Long Range signal definitions.
 # DID: (response CAN ID, ISO-TP single-frame length, raw bytes, scale, offset).
 SPECS = {
@@ -188,7 +215,11 @@ def analyze(rows, max_skew=0.5, max_gap=5.0):
     net = drawn - returned if accepted else None
     eff = net * 100 / distance if (net is not None and distance and distance > 0
                                    and coverage >= 0.9 and odo_aligned) else None
+    events = recovery_events(pairs, max_gap)
     summary = {
+        "estimated_dashboard_start_percent": dashboard_soc(data["B046"][0][1]) if data["B046"] else None,
+        "estimated_dashboard_end_percent": dashboard_soc(data["B046"][-1][1]) if data["B046"] else None,
+        "pack_return_events_over_1Wh": [e for e in events if e["returned_kwh"] > 0.001],
         "duration_seconds": duration,
         "voltage_samples": len(data["B042"]),
         "current_samples": len(data["B043"]),
