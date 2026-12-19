@@ -1264,7 +1264,9 @@
                 "value": "Starting charge",
                 "description": "Starting charge"
               }
-            }
+            },
+            "max": 255,
+            "unit": "scalar"
           }
         }
       ]
@@ -3748,7 +3750,9 @@
                 "value": "Park",
                 "description": "Park"
               }
-            }
+            },
+            "max": 255,
+            "unit": "scalar"
           }
         }
       ],
@@ -3861,12 +3865,16 @@
             "len": 8,
             "map": {
               "0": {
-                "value": "Off"
+                "value": "Off",
+                "description": "Off"
               },
               "2": {
-                "value": "On"
+                "value": "On",
+                "description": "On"
               }
-            }
+            },
+            "max": 255,
+            "unit": "scalar"
           }
         }
       ],
@@ -3901,12 +3909,16 @@
             "len": 8,
             "map": {
               "1": {
-                "value": "Applied"
+                "value": "Applied",
+                "description": "Applied"
               },
               "2": {
-                "value": "Released"
+                "value": "Released",
+                "description": "Released"
               }
-            }
+            },
+            "max": 255,
+            "unit": "scalar"
           },
           "name": "Parking brake (provisional)"
         }
