@@ -3263,7 +3263,7 @@
             "add": -30,
             "unit": "celsius"
           },
-          "name": "Experimental HVAC temperature"
+          "name": "Experimental HVAC face vent temperature"
         }
       ]
     },
@@ -3956,6 +3956,33 @@
         "from": 2023,
         "to": 2023
       }
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "B001"
+      },
+      "freq": 10,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_SETPOINT",
+          "name": "Experimental HVAC set temperature",
+          "path": "Climate",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "div": 10,
+            "unit": "celsius"
+          }
+        }
+      ]
     }
   ]
 }
