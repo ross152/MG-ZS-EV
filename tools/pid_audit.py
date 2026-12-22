@@ -57,6 +57,10 @@ def audit(rows, targets, output, context):
         reply = raw.upper().replace(' ', '').strip('>\r\n')
         if cmd in ('ATZ', 'ATWS', 'ATD'):
             header = receive = None
+        if response is None and cmd.startswith("ATSH"):
+            header = None
+        if response is None and cmd.startswith("ATCRA"):
+            receive = None
         if cmd.startswith('ATSH') and reply == 'OK':
             header = cmd[4:]
         if cmd.startswith('ATCRA') and reply == 'OK':
@@ -77,7 +81,7 @@ def audit(rows, targets, output, context):
         status, payload = classify(reply, addr, req)
         entry = output[(context, *key)]
         counts = entry['counts']
-        counts[status] += 1
+        counts["unstored" if response is None else status] += 1
         if receive and receive != addr:
             entry['filter_mismatches'] += 1
         if payload is not None:
