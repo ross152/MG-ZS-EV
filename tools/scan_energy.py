@@ -17,7 +17,7 @@ from collections import defaultdict
 from contextlib import contextmanager
 from pathlib import Path, PurePosixPath
 
-VERSION = "0.8.2"
+VERSION = "0.9.7"
 
 
 def dashboard_soc(raw):
@@ -64,9 +64,9 @@ def readonly_database(source: Path):
         if zipfile.is_zipfile(source):
             with zipfile.ZipFile(source) as archive:
                 names = archive.namelist()
-                candidates = [n for n in names if PurePosixPath(n).name == "db.sqlite"]
+                candidates = [n for n in names if PurePosixPath(n).name in ("db.sqlite", "recorded.sqlite")]
                 if len(candidates) != 1:
-                    raise ValueError("Expected exactly one db.sqlite in the archive")
+                    raise ValueError("Expected exactly one db.sqlite or recorded.sqlite in the archive")
                 name = candidates[0]
                 for suffix in ("", "-wal", "-shm"):
                     member = name + suffix
@@ -89,6 +89,20 @@ def readonly_database(source: Path):
         # Do not use immutable=1: that can ignore an exported WAL.
         conn = sqlite3.connect(db.as_uri() + "?mode=ro", uri=True)
         try:
+            # Compatibility view exists only in this isolated connection.
+            tables = {r[0].lower() for r in conn.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'")}
+            if 'zcommandresponse' not in tables and {'commands', 'command_texts', 'sessions'} <= tables:
+                conn.execute("""CREATE TEMP VIEW ZCOMMANDRESPONSE AS
+                    SELECT c.key AS Z_PK, s.session AS ZSESSION,
+                           s.started + c.at_us / 1000000.0 AS ZTIMESTAMP,
+                           t.command AS ZCOMMAND, c.response AS ZRESPONSE
+                    FROM main.commands c
+                    JOIN main.command_texts t ON t.id = c.command
+                    JOIN main.sessions s ON s.session = (c.key >> 24)""")
+                if conn.execute('SELECT count(*) FROM ZCOMMANDRESPONSE').fetchone() != conn.execute(
+                        'SELECT count(*) FROM commands').fetchone():
+                    raise ValueError("Unrecognised Pelican session or command mapping")
             conn.execute("PRAGMA query_only = ON")
             yield conn
         finally:
@@ -164,11 +178,14 @@ def split_energy(a, b, seconds):
 def analyze(rows, max_skew=0.5, max_gap=5.0):
     """One session only; rows are (timestamp, command, response)."""
     stamps, signals = [], defaultdict(dict)
+    missing_power = 0
     invalid = defaultdict(set)
     for t, cmd, response in rows:
         if not isinstance(t, (int, float)) or not math.isfinite(t):
             continue
         stamps.append(t)
+        if response is None and isinstance(cmd, str) and cmd.startswith(("22B042", "22B043")):
+            missing_power += 1
         decoded = decode(cmd, response)
         if decoded:
             did, val = decoded
@@ -202,6 +219,9 @@ def analyze(rows, max_skew=0.5, max_gap=5.0):
                        abs(odo[-1][0] - pairs[-1][0]) <= 60)
     median_gap = statistics.median(gaps) if gaps else None
     warnings = []
+    if missing_power:
+        warnings.append(f"{missing_power} voltage/current requests lack stored replies. "
+                        "Only recorded samples used. Short gaps may be interpolated.")
     if not accepted:
         warnings.append("No adequately spaced power segments; energy withheld.")
     elif coverage < 0.9:
