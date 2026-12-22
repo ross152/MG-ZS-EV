@@ -672,30 +672,6 @@
       "rax": "7EC",
       "dbg": true,
       "cmd": {
-        "22": "B00F"
-      },
-      "freq": 4,
-      "filter": {
-        "from": 2021
-      },
-      "signals": [
-        {
-          "id": "ZSEV_EVCC_CHARGING",
-          "path": "Battery.EVCC",
-          "fmt": {
-            "len": 8,
-            "max": 255,
-            "unit": "scalar"
-          },
-          "name": "Charging"
-        }
-      ]
-    },
-    {
-      "hdr": "7E4",
-      "rax": "7EC",
-      "dbg": true,
-      "cmd": {
         "22": "B010"
       },
       "freq": 4,
@@ -4059,6 +4035,59 @@
           }
         }
       ]
+    },
+    {
+      "hdr": "785",
+      "rax": "78D",
+      "dbg": true,
+      "cmd": {
+        "22": "B025"
+      },
+      "freq": 30,
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_LOAD",
+          "path": "Electrical",
+          "fmt": {
+            "len": 16,
+            "max": 16383.75,
+            "div": 4,
+            "unit": "percent"
+          },
+          "name": "Experimental DC/DC converter load"
+        }
+      ],
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
+    },
+    {
+      "hdr": "785",
+      "rax": "78D",
+      "dbg": true,
+      "cmd": {
+        "22": "B026"
+      },
+      "freq": 60,
+      "signals": [
+        {
+          "id": "ZSEV_DCDC_T",
+          "path": "Electrical",
+          "fmt": {
+            "len": 16,
+            "max": 65495,
+            "min": -40,
+            "add": -40,
+            "unit": "celsius"
+          },
+          "name": "Experimental DC/DC converter temperature"
+        }
+      ],
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      }
     }
   ]
 }
