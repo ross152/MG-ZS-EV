@@ -12,12 +12,14 @@ from scan_energy import analyze, dashboard_soc, decode, split_energy
 
 def estimate(raw):
     """Keep the previous fit intact. Interpolate to driver-observed full."""
-    if raw is None or not 21.7 <= round(raw,6) <= 92.3:
+    if raw is None or not 21.7 <= round(raw,6) <= 92.4:
         return None
     if raw <= 77.3:
         return dashboard_soc(raw)
     if raw <= 80.6:
         return round(raw*1.062446612+1.36287036,2)
+    if round(raw, 6) >= 92.3:
+        return 100.0
     return round(87 + (raw-80.6)*13/11.7,2)
 
 
