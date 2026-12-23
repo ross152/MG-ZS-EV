@@ -4088,6 +4088,162 @@
         "from": 2023,
         "to": 2023
       }
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E037"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_POWER",
+          "name": "Experimental HVAC power",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar",
+            "map": {
+              "0": {
+                "value": "Off",
+                "description": "Off"
+              },
+              "1": {
+                "value": "On",
+                "description": "On"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E007"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_VENT_MODE",
+          "name": "Experimental Vent selection",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar",
+            "map": {
+              "0": {
+                "value": "Face",
+                "description": "Face"
+              },
+              "1": {
+                "value": "Floor and face",
+                "description": "Floor and face"
+              },
+              "2": {
+                "value": "Floor",
+                "description": "Floor"
+              },
+              "3": {
+                "value": "Windscreen and floor",
+                "description": "Windscreen and floor"
+              },
+              "4": {
+                "value": "Windscreen",
+                "description": "Windscreen"
+              },
+              "6": {
+                "value": "Off",
+                "description": "Off"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E01E"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_INTAKE",
+          "name": "Experimental Air intake",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar",
+            "map": {
+              "0": {
+                "value": "Recirculate",
+                "description": "Recirculate"
+              },
+              "1": {
+                "value": "Fresh air",
+                "description": "Fresh air"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "hdr": "750",
+      "rax": "758",
+      "dbg": true,
+      "cmd": {
+        "22": "E038"
+      },
+      "freq": 60,
+      "filter": {
+        "from": 2023,
+        "to": 2023
+      },
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_REAR_DEMIST",
+          "name": "Experimental Rear demister",
+          "path": "Climate",
+          "fmt": {
+            "len": 8,
+            "max": 255,
+            "unit": "scalar",
+            "map": {
+              "0": {
+                "value": "Off",
+                "description": "Off"
+              },
+              "1": {
+                "value": "On",
+                "description": "On"
+              }
+            }
+          }
+        }
+      ]
     }
   ]
 }
