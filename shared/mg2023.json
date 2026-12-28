@@ -1,0 +1,234 @@
+{
+  "version": "1.0",
+  "license": "CC BY-SA 4.0",
+  "source": "https://github.com/ross152/MG-ZS-EV/blob/main/signalsets/v3/default.json",
+  "attribution": "OBDb contributors and ross152",
+  "entries": [
+    {
+      "id": "7E5:B046",
+      "header": "7E5",
+      "reply": "7ED",
+      "request": "22B046",
+      "signals": [
+        {
+          "id": "ZSEV_SOC",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 100,
+            "mul": 0.1062446612,
+            "add": 1.36287036,
+            "unit": "percent"
+          },
+          "name": "Estimated dashboard SOC (fit for 25-83% displayed)",
+          "suggestedMetric": "stateOfCharge"
+        },
+        {
+          "id": "ZSEV_SOC_RAW",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 100,
+            "div": 10,
+            "unit": "percent"
+          },
+          "name": "Raw BMS state of charge"
+        }
+      ]
+    },
+    {
+      "id": "7E5:B0CE",
+      "header": "7E5",
+      "reply": "7ED",
+      "request": "22B0CE",
+      "signals": [
+        {
+          "id": "ZSEV_Range",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 477,
+            "div": 10,
+            "unit": "kilometers"
+          },
+          "name": "BMS estimated range",
+          "suggestedMetric": "electricRange"
+        }
+      ]
+    },
+    {
+      "id": "724:B001",
+      "header": "724",
+      "reply": "72C",
+      "request": "22B001",
+      "signals": [
+        {
+          "id": "ZSEV_TP_FL",
+          "path": "Tires",
+          "fmt": {
+            "len": 8,
+            "max": 148,
+            "mul": 0.5801509509208672,
+            "unit": "psi"
+          },
+          "name": "Front left tire pressure",
+          "suggestedMetric": "frontLeftTirePressure"
+        },
+        {
+          "id": "ZSEV_TP_FR",
+          "path": "Tires",
+          "fmt": {
+            "bix": 8,
+            "len": 8,
+            "max": 148,
+            "mul": 0.5801509509208672,
+            "unit": "psi"
+          },
+          "name": "Front right tire pressure",
+          "suggestedMetric": "frontRightTirePressure"
+        },
+        {
+          "id": "ZSEV_TP_RR",
+          "path": "Tires",
+          "fmt": {
+            "bix": 16,
+            "len": 8,
+            "max": 148,
+            "mul": 0.5801509509208672,
+            "unit": "psi"
+          },
+          "name": "Rear right tire pressure",
+          "suggestedMetric": "rearRightTirePressure"
+        },
+        {
+          "id": "ZSEV_TP_RL",
+          "path": "Tires",
+          "fmt": {
+            "bix": 24,
+            "len": 8,
+            "max": 148,
+            "mul": 0.5801509509208672,
+            "unit": "psi"
+          },
+          "name": "Rear left tire pressure",
+          "suggestedMetric": "rearLeftTirePressure"
+        }
+      ]
+    },
+    {
+      "id": "750:B001",
+      "header": "750",
+      "reply": "758",
+      "request": "22B001",
+      "signals": [
+        {
+          "id": "ZSEV_HVAC_SETPOINT",
+          "name": "HVAC set temperature",
+          "path": "Climate",
+          "fmt": {
+            "len": 16,
+            "min": 0,
+            "max": 6553.5,
+            "div": 10,
+            "unit": "celsius"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7E5:B042",
+      "header": "7E5",
+      "reply": "7ED",
+      "request": "22B042",
+      "signals": [
+        {
+          "id": "ZSEV_HVBAT_VOLTAGE",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 500,
+            "mul": 0.25,
+            "unit": "volts"
+          },
+          "name": "HV battery voltage",
+          "suggestedMetric": "tractionBatteryVoltage"
+        }
+      ]
+    },
+    {
+      "id": "7E5:B043",
+      "header": "7E5",
+      "reply": "7ED",
+      "request": "22B043",
+      "signals": [
+        {
+          "id": "ZSEV_HVBAT_CURRENT",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 638.375,
+            "mul": 0.025,
+            "add": -1000,
+            "unit": "amps",
+            "min": -1000
+          },
+          "name": "HV battery current",
+          "suggestedMetric": "tractionBatteryCurrent"
+        }
+      ]
+    },
+    {
+      "id": "7E3:BA00",
+      "header": "7E3",
+      "reply": "7EB",
+      "request": "22BA00",
+      "signals": [
+        {
+          "id": "ZSEV_VSS",
+          "path": "Movement",
+          "fmt": {
+            "len": 16,
+            "max": 455.35,
+            "min": -200,
+            "div": 100,
+            "add": -200,
+            "unit": "kilometersPerHour"
+          },
+          "name": "Vehicle reported speed",
+          "suggestedMetric": "speed"
+        }
+      ]
+    },
+    {
+      "id": "7E5:B061",
+      "header": "7E5",
+      "reply": "7ED",
+      "request": "22B061",
+      "signals": [
+        {
+          "id": "ZSEV_HVBAT_SOH",
+          "path": "Battery",
+          "fmt": {
+            "len": 16,
+            "max": 100,
+            "div": 100,
+            "unit": "percent"
+          },
+          "name": "HV battery health",
+          "suggestedMetric": "stateOfHealth"
+        }
+      ]
+    }
+  ],
+  "driveIQ": [
+    "7E5:B046",
+    "7E5:B0CE",
+    "724:B001"
+  ],
+  "wheelOrder": [
+    "FL",
+    "FR",
+    "RL",
+    "RR"
+  ]
+}
