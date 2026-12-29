@@ -1,4 +1,4 @@
-"""MG ZS EV v1.0 offline session analysis. One vehicle per invocation."""
+"""MG ZS EV v1.1 offline session analysis. One vehicle per invocation."""
 import argparse
 from datetime import datetime, timedelta, timezone
 import json
@@ -6,6 +6,7 @@ from pathlib import Path
 import statistics
 import re
 
+from phases import split, history, charging, mode_ranges, parked_profile
 from monitor import estimate
 from reconstruct import restore
 from regen import parse
@@ -122,8 +123,17 @@ def trend(records):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('files', type=Path, nargs='+')
+    parser.add_argument('files', type=Path, nargs='*')
+    parser.add_argument('--normal-km',type=float)
+    parser.add_argument('--parked-profile',type=Path)
     args = parser.parse_args()
+    if args.parked_profile:
+        if args.files or args.normal_km is not None:
+            parser.error('Generate the parked profile separately')
+        print(json.dumps(parked_profile(json.loads(args.parked_profile.read_text())),indent=2))
+        return
+    if not args.files:
+        parser.error('Supply a recording')
     records = []
     seen = set()
     for source in args.files:
@@ -139,9 +149,21 @@ def main():
                 if any(window[0]<b and window[1]>a for a,b in seen):
                     parser.error('Overlapping sessions. Supply non-overlapping exports.')
                 seen.add(window)
-                records.append(session(rows))
+                record = session(rows)
+                parts = list(split(rows))
+                if any(kind=='charging' for kind,_ in parts):
+                    record['phases'] = []
+                    for kind,block in parts:
+                        phase = session(block)
+                        if kind=='charging':
+                            phase.update(kind=kind,charge=charging(block),quality_index=0)
+                        record['phases'].append(phase)
+                    record['quality_index'] = 0
+                records.append(record)
     records.sort(key=lambda x:x['start'])
-    print(json.dumps(dict(version='1.0',sessions=records,health=trend(records)),indent=2))
+    print(json.dumps(dict(version='1.1',sessions=records,health=trend(records),
+                          soh_review=history(records),
+                          mode_estimates_km=mode_ranges(args.normal_km) if args.normal_km is not None else None),indent=2))
 
 
 if __name__ == '__main__':
